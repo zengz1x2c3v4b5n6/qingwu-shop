@@ -1,0 +1,2 @@
+quote:" backtick:` single:' slash:/ backslash:\
+line2 with "key": "value" and ${var}
